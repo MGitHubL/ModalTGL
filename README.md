@@ -5,6 +5,8 @@ IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026.
 
 If you find any problems, feel free to contact us: ```mengliuedu@163.com```.
 
+#### Note: We recommend excluding the current Google dataset from future benchmarks due to a node-mapping issue.
+
 ## Dataset
 
 ### Download
